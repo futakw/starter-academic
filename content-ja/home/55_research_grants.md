@@ -28,7 +28,7 @@ item:
   organization_url: "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K25580/"
   date_start: "2026-07-31"
   date_end: "2028-03-31"
-  description: "科研費・研究活動スタート支援。研究代表者。「信頼できるVLAの実現に向けた安全評価基盤の構築」。総額260万円（直接経費200万円、間接経費60万円）。 <div class=\"pub-tags\" style=\"margin-top:.35rem\"><a href=\"https://arxiv.org/abs/2609.33707\" target=\"_blank\" rel=\"noopener\"><span class=\"pub-venue-tag pub-venue-tag-inline\">arXiv Preprint</span></a></div>"
+  description: "科研費・研究活動スタート支援。研究代表者。「信頼できるVLAの実現に向けた安全評価基盤の構築」。総額260万円（直接経費200万円、間接経費60万円）。 <div class=\"pub-tags\" style=\"margin-top:.35rem\"><a href=\"https://arxiv.org/abs/2609.33707\" target=\"_blank\" rel=\"noopener\"><span class=\"pub-venue-tag pub-venue-tag-inline\">ICLR 2027</span></a></div>"
   title: "科研費・研究活動スタート支援"
   url: "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K25580/"
 

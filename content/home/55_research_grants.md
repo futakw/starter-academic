@@ -28,7 +28,7 @@ item:
   organization_url: "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26K25580/"
   date_start: "2026-07-31"
   date_end: "2028-03-31"
-  description: "Grant-in-Aid for Research Activity Start-up (Kakenhi). Principal Investigator. \"Building a Safety Evaluation Framework for Trustworthy Vision-Language-Action Models.\" Total: ¥2,600,000 (direct: ¥2,000,000; indirect: ¥600,000). <div class=\"pub-tags\" style=\"margin-top:.35rem\"><a href=\"https://arxiv.org/abs/2609.33707\" target=\"_blank\" rel=\"noopener\"><span class=\"pub-venue-tag pub-venue-tag-inline\">arXiv Preprint</span></a></div>"
+  description: "Grant-in-Aid for Research Activity Start-up (Kakenhi). Principal Investigator. \"Building a Safety Evaluation Framework for Trustworthy Vision-Language-Action Models.\" Total: ¥2,600,000 (direct: ¥2,000,000; indirect: ¥600,000). <div class=\"pub-tags\" style=\"margin-top:.35rem\"><a href=\"https://arxiv.org/abs/2609.33707\" target=\"_blank\" rel=\"noopener\"><span class=\"pub-venue-tag pub-venue-tag-inline\">ICLR 2027</span></a></div>"
   title: "Grant-in-Aid for Research Activity Start-up (Kakenhi)"
   url: "https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-26K25580/"
 

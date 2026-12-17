@@ -22,7 +22,7 @@
       ],
       "links": [
         {
-          "label": "View Collapse · プレプリント",
+          "label": "View Collapse · ICLR 2027",
           "url": "https://arxiv.org/abs/2609.33707",
           "title": "Does Adversarial Training Improve Generalization in Multi-View VLAs? Revealing and Mitigating View Collapse",
           "publication": "15_ViewCollapse"
